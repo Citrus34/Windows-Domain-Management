@@ -24,12 +24,13 @@ Basic application of Windows Server and Active Directory using Virtual Box VMs a
 
 I then created 2 Virtual Machines in VirtualBox, DC01 and CLIENT01, with the following configurations:
 
-<img src="file:///C:/Users/cmbea/Pictures/Typedown/0a1dcf72-0d3f-47d5-ac10-cce8ab055944.png" title="" alt="0a1dcf72-0d3f-47d5-ac10-cce8ab055944" style="zoom:50%;">
+<img width="448" height="265" alt="Device configs" src="https://github.com/user-attachments/assets/332b5db5-a39a-4112-a7b4-367362f19f88" />
+
 
 I got ISO files for both Windows Server 2025 and Windows 11 from Microsofts official websites, and after some basic setup of Admin credentials on DC01, creating a domain user on CLIENT01, and running some Windows updates, rthe devices were ready to begin.
 
-<img title="" src="file:///C:/Users/cmbea/Pictures/Typedown/c591b28b-046e-4064-9354-0075f29ead57.png" alt="c591b28b-046e-4064-9354-0075f29ead57" style="zoom:25%;">
-<img title="" src="file:///C:/Users/cmbea/Pictures/Typedown/f4f4f725-fd92-488b-aefd-6a56558f4439.png" alt="f4f4f725-fd92-488b-aefd-6a56558f4439" style="zoom:25%;">
+<img width="901" height="619" alt="DC01 running" src="https://github.com/user-attachments/assets/6d9e9ffd-b868-4ec6-98f8-ea730067b301" />
+<img width="817" height="626" alt="CLIENT01 running" src="https://github.com/user-attachments/assets/4f25c616-5842-4f3f-89c7-fd1ab440c66c" />
 
 ### 2. Domain Creation
 
